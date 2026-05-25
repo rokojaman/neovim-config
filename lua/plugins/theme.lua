@@ -1,0 +1,1 @@
+/home/roko/.config/omarchy/current/theme/neovim.lua
